@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>АРХИВ №03</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 20px;
+    background: #000;
+    color: #fff;
+    font-family: "Times New Roman", serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 34px;
+    margin-bottom: 8px;
+    letter-spacing: 5px;
+}
+
+.triangle {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background: #444;
+    margin: 25px 0;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: normal;
+    letter-spacing: 4px;
+}
+
+h2 {
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    color: #999;
+    margin-bottom: 35px;
+}
+
+.record {
+    text-align: left;
+    line-height: 1.7;
+    font-size: 17px;
+    color: #ddd;
+}
+
+.record p {
+    margin-bottom: 22px;
+}
+
+.hint {
+    margin-top: 35px;
+    color: #888;
+    font-size: 15px;
+    font-style: italic;
+}
+
+button, input {
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input {
+    width: 160px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    cursor: pointer;
+    margin-top: 15px;
+    padding: 12px 25px;
+}
+
+button:hover {
+    background: #222;
+}
+
+#result {
+    display: none;
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+#result a {
+    color: white;
+    text-decoration: underline;
+}
+
+.error {
+    color: #888;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="triangle">△</div>
+<div class="logo">517</div>
+
+<div class="line"></div>
+
+<h1>ПОСЛЕДНЯЯ ЗАПИСЬ</h1>
+<h2>АРХИВ №03</h2>
+
+<div class="record">
+
+<p>
+Архив был обнаружен совершенно случайно.
+Сначала я не придал ему особого значения.
+Никто не заметил, что одна страница отсутствовала.
+</p>
+
+<p>
+Несколько дней ушло на восстановление повреждённых записей.
+Большая часть информации оказалась бесполезной.
+Обычные ошибки иногда скрывают нечто большее.
+</p>
+
+<p>
+Некоторые документы повторялись, другие содержали
+противоречивые сведения. Я решил начать проверку заново.
+Лишь один документ оставался неизменным.
+</p>
+
+<p>
+Единственное, что объединяло все найденные материалы, —
+странная последовательность событий.
+Ь — странный символ, который я обнаружил на полях.
+</p>
+
+<p>
+Записи велись разными людьми, но иногда казалось,
+что их автор — один и тот же человек.
+Даты в документах не совпадали.
+</p>
+
+<p>
+Дальнейший поиск ничего не дал. Возможно,
+нужная информация всё это время находилась передо мной.
+Всё указывало на то, что поиск ещё не окончен.
+</p>
+
+<p>
+Я решил оставить эту запись последней.
+Если кто-нибудь её найдёт, надеюсь, он поймёт,
+что именно я пытался сохранить.
+А может быть, кто-то уже нашёл ответ.
+</p>
+
+</div>
+
+<div class="hint">
+Не всё здесь принадлежит этому тексту.
+</div>
+
+<div class="line"></div>
+
+<p>Введите найденный ответ:</p>
+
+<input type="text" id="answer" maxlength="10"
+placeholder="••">
+
+<br>
+
+<button onclick="checkAnswer()">ПРОВЕРИТЬ</button>
+
+<div id="error" class="error"></div>
+
+<div id="result">
+    <div class="line"></div>
+    <p>ФРАГМЕНТ ОБНАРУЖЕН</p>
+    <h1>02</h1>
+    <p>Следующая запись ожидает своего читателя.</p>
+    <a href="https://cicada517-source.github.io/Website-517-4/">
+        ПЕРЕЙТИ ДАЛЬШЕ
+    </a>
+</div>
+
+</div>
+
+<script>
+function checkAnswer() {
+    const answer = document
+        .getElementById("answer")
+        .value.trim();
+
+    if (answer === "02" || answer === "2") {
+        document.getElementById("result").style.display = "block";
+        document.getElementById("error").textContent = "";
+    } else {
+        document.getElementById("error").textContent =
+            "Ответ не найден.";
+    }
+}
+</script>
+
+</body>
+</html>
